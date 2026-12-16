@@ -13,6 +13,7 @@ This repository contains R scripts developed for data preprocessing, machine lea
 | `02_MachineLearning_Brierplot_ECC.R` | Machine learning model development and performance evaluation for ECC prediction. |
 | `02_MachineLearning_SSB_Brierplot.R` | Machine learning model development and performance evaluation for early sugar consumption prediction. |
 | `Descriptive_Tables_Supplementary.R` | Generation of descriptive and supplementary tables. |
+| `data/Base_Sintetica_ECC_SSB_1141.csv` | Synthetic dataset provided for code demonstration and testing purposes. |
 
 ## Software
 
@@ -20,11 +21,15 @@ All analyses were conducted using R. Required packages are specified in the resp
 
 ## Data Availability
 
-The individual-level cohort data are not publicly available in this repository due to ethical and confidentiality restrictions.
+The individual-level cohort data are not publicly available due to ethical and confidentiality restrictions.
+
+A synthetic dataset (`Base_Sintetica_ECC_SSB_1141.csv`) is provided in the `data` folder to illustrate the structure of the dataset and support code demonstration and testing. This dataset contains artificially generated observations and does not represent actual study participants or reproduce the original cohort data.
+
+Access to the original dataset may be subject to institutional and ethical approvals.
 
 ## Reproducibility
 
-The scripts are provided to document the analytical procedures and support research transparency and reproducibility. Access to the original dataset may be subject to institutional and ethical approvals.
+The scripts are provided to document the analytical procedures and support research transparency and reproducibility. The synthetic dataset is intended for illustrative and testing purposes only and should not be used to reproduce or interpret the study's actual results.
 
 ## Author
 
